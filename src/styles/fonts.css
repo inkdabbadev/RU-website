@@ -1,0 +1,36 @@
+@import url("https://fonts.googleapis.com/css2?family=Jacquard+12&family=Mukta+Mahee:wght@300;400;500;600;700;800&display=swap");
+
+@font-face {
+  font-family: "Bits Indian Calligram";
+  src: local("Bits Indian Calligram"), local("Bits Indian Calligraphy"), local("Bits indain calligram");
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Bits Indian Calligram Italic";
+  src:
+    url("/fonts/bitsindiancalligra-Italic.ttf") format("truetype"),
+    local("Bits Indian Calligram Italic"),
+    local("Bits Indian Calligraphy Italic");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "ED Daffodil";
+  src:
+    url("/fonts/EDDaffodil-Regular.woff2") format("woff2"),
+    local("ED Daffodil"),
+    local("Ed Daffodil"),
+    local("Daffodil");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Jaquard12";
+  src: local("Jaquard12"), local("Jacquard 12");
+  font-display: swap;
+}
